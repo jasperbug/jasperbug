@@ -1,19 +1,23 @@
-# Hi, I'm Jasper Tsai
+# Jasper Tsai
 
-I'm a founder and engineer building AI that identifies plastics for chemical recycling. My work runs from the camera on a factory floor to the apps people use on their phones. I started out at GeoVision, where I built computer vision systems for license plate recognition, facial recognition, and person and vehicle detection.
+**Founder & AI Engineer · Taipei, Taiwan**
 
-I'm also the technical co-founder of [SoloBeauté](https://www.solobeaute.com), a beauty marketplace I helped build and ship on iOS, Android, and the web.
+I build computer vision and multimodal LLM systems for plastic identification in chemical recycling at **Asper**, where I lead a small international engineering team. I'm also the technical co-founder of **[SoloBeauté](https://www.solobeaute.com)**, a beauty marketplace shipped on iOS, Android, and the web. Earlier, I worked at **GeoVision** on production license plate recognition, facial recognition, and object detection.
 
-## What I'm working on
+## Focus
 
-At Asper, I lead a small international engineering team. We're connecting on-device vision models with multimodal LLMs to identify plastic materials, and running edge inference on NVIDIA Jetson Orin with ONNX, TensorRT, and Triton. I'm also working on offline evaluations to compare models before putting changes into use.
+- **Applied LLM & agent systems:** Structured outputs (OpenAI Responses API, Gemini), Model Context Protocol (MCP) tool servers, and reproducible offline evaluation harnesses.
+- **Computer vision & edge AI:** On-device inference on NVIDIA Jetson Orin (ONNX Runtime, TensorRT, Triton) paired with multimodal LLMs.
+- **End-to-end engineering:** Taking systems from factory-floor cameras and evaluation pipelines to consumer web and mobile products.
 
 ## Featured projects
 
-- [vision-llm-evals](https://github.com/jasperbug/vision-llm-evals) — Evaluation toolkit for vision models and multimodal LLMs: compares OpenAI (Responses API with Structured Outputs), Gemini, HTTP, and on-device ONNX models with leakage-safe splits, confidence intervals, budget caps, and cost and latency reports. Runs offline with a mock provider.
-- [solobeaute-mcp](https://github.com/jasperbug/solobeaute-mcp) — Read-only MCP server that lets AI agents search SoloBeauté's beauty workspaces and open time slots. Open-source version of the production server, with synthetic data, an OpenAI Agents SDK example, and tool-calling evals.
-- [YouTubeTranscriber](https://github.com/jasperbug/YouTubeTranscriber) — Transcribes YouTube videos with Whisper and uses GPT to clean up the transcript and generate a topic timeline.
-- [solobeaute_web](https://github.com/jasperbug/solobeaute_web) — The Next.js frontend for SoloBeauté, including its multilingual website and app links.
+| Project | Focus | Highlights |
+| --- | --- | --- |
+| [**vision-llm-evals**](https://github.com/jasperbug/vision-llm-evals) | Multimodal LLM & CV evaluation | Compares OpenAI (Responses API + Structured Outputs), Gemini, HTTP, and local ONNX models with leakage-safe splits, Wilson & cluster bootstrap intervals, budget caps, and cost/latency reports. Runs offline with a mock provider. |
+| [**solobeaute-mcp**](https://github.com/jasperbug/solobeaute-mcp) | MCP server & agent evals | Sanitized open-source version of SoloBeauté's read-only MCP server (8 tools, stdio + Streamable HTTP, Zod validation, rate limiting) with synthetic data, an OpenAI Agents SDK example, and tool-calling evals. |
+| [**solobeaute_web**](https://github.com/jasperbug/solobeaute_web) | Production web frontend | Multilingual Next.js 14 frontend for [solobeaute.com](https://www.solobeaute.com) with search, professional profiles, mobile app handoff, and MCP integration. |
+| [**YouTubeTranscriber**](https://github.com/jasperbug/YouTubeTranscriber) | Speech & LLM utility | Downloads YouTube audio with `yt-dlp`, transcribes locally with OpenAI Whisper, and uses GPT-4o to produce cleaned transcripts and topic timelines. |
 
 ## Patents
 
@@ -25,12 +29,10 @@ Co-inventor of two Taiwan invention patents:
 ## Tech stack
 
 - **Languages:** Python, TypeScript, JavaScript, Swift, SQL
-- **LLMs:** OpenAI API, Gemini API, structured outputs, offline evaluation, MCP
-- **Computer vision and edge AI:** PyTorch, ONNX / ONNX Runtime, TensorRT, Triton, NVIDIA Jetson Orin, Core ML
-- **Apps and backend:** Next.js, React, SwiftUI, Flask, PostgreSQL, Docker, GCP Cloud Run, Vercel
+- **LLMs & Agents:** OpenAI API (Responses API, Structured Outputs, Agents SDK), Gemini API, MCP, offline evaluation
+- **CV & Edge AI:** PyTorch, ONNX / ONNX Runtime, TensorRT, Triton, NVIDIA Jetson Orin, Core ML
+- **Web & Infrastructure:** Next.js, React, SwiftUI, Flask, PostgreSQL, Docker, GCP Cloud Run, Vercel
 
 ## Contact
 
-[j@aspertw.com](mailto:j@aspertw.com)
-
-[LinkedIn](https://www.linkedin.com/in/jasper850903)
+[LinkedIn](https://www.linkedin.com/in/jasper850903) · [j@aspertw.com](mailto:j@aspertw.com)
