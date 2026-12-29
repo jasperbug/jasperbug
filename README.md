@@ -14,6 +14,7 @@ I build computer vision and multimodal LLM systems for plastic identification in
 
 | Project | Focus | Highlights |
 | --- | --- | --- |
+| [**solobeaute-mcp-evals**](https://github.com/jasperbug/solobeaute-mcp-evals) | LLM tool-calling & evaluation | OpenAI Responses API assistant that answers only from SoloBeauté's public MCP server (8 allowlisted read-only tools), with a 110-item bilingual eval graded by Structured Outputs and a rate-limited Next.js demo. On the committed live run: 94.5% tool selection accuracy, 84.0% correct refusals on trap items. |
 | [**vision-llm-evals**](https://github.com/jasperbug/vision-llm-evals) | Multimodal LLM & CV evaluation | Compares OpenAI (Responses API + Structured Outputs), Gemini, HTTP, and local ONNX models with leakage-safe splits, Wilson & cluster bootstrap intervals, budget caps, and cost/latency reports. Runs offline with a mock provider. |
 | [**solobeaute-mcp**](https://github.com/jasperbug/solobeaute-mcp) | MCP server & agent evals | Sanitized open-source version of SoloBeauté's read-only MCP server (8 tools, stdio + Streamable HTTP, Zod validation, rate limiting) with synthetic data, an OpenAI Agents SDK example, and tool-calling evals. |
 | [**solobeaute_web**](https://github.com/jasperbug/solobeaute_web) | Production web frontend | Multilingual Next.js 14 frontend for [solobeaute.com](https://www.solobeaute.com) with search, professional profiles, mobile app handoff, and MCP integration. |
