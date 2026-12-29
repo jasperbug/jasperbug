@@ -10,6 +10,7 @@ At Asper, I lead a small international engineering team. We're connecting on-dev
 
 ## Featured projects
 
+- [solobeaute-mcp](https://github.com/jasperbug/solobeaute-mcp) — Read-only MCP server that lets AI agents search SoloBeauté's beauty workspaces and open time slots. Open-source version of the production server, with synthetic data, an OpenAI Agents SDK example, and tool-calling evals.
 - [YouTubeTranscriber](https://github.com/jasperbug/YouTubeTranscriber) — Transcribes YouTube videos with Whisper and uses GPT to clean up the transcript and generate a topic timeline.
 - [solobeaute_web](https://github.com/jasperbug/solobeaute_web) — The Next.js frontend for SoloBeauté, including its multilingual website and app links.
 
