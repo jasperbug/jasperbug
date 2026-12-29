@@ -30,3 +30,5 @@ Co-inventor of two Taiwan invention patents:
 ## Contact
 
 [j@aspertw.com](mailto:j@aspertw.com)
+
+[LinkedIn](https://www.linkedin.com/in/jasper850903)
